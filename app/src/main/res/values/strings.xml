@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">OpenScreener</string>
+    <string name="channel_name">Snap Key listener</string>
+
+    <string name="status_off">OpenScreener is off</string>
+    <string name="status_connecting">Connecting…</string>
+    <string name="status_listening">Snap Key active</string>
+    <string name="status_no_backend">Snap Key inactive</string>
+    <string name="status_no_key">Snap Key not found</string>
+    <string name="detail_off">Turn it on to use the Snap Key</string>
+    <string name="detail_connecting">Looking for root or Shizuku</string>
+    <string name="detail_via">Through %1$s</string>
+    <string name="detail_fallback">Chosen method unavailable, using %1$s</string>
+    <string name="detail_no_backend">Neither root nor Shizuku answers</string>
+    <string name="detail_no_key">No input device reports the Plus Key on this phone</string>
+    <string name="backend_root">root</string>
+    <string name="backend_shizuku_root">Shizuku (root)</string>
+    <string name="backend_shizuku_adb">Shizuku (adb)</string>
+
+    <string name="section_key">Snap Key</string>
+    <string name="section_method">Method</string>
+    <string name="section_screenshot">Screenshot</string>
+    <string name="section_feel">Presses</string>
+    <string name="section_setup">To finish setting up</string>
+
+    <string name="gesture_single">Single press</string>
+    <string name="gesture_double">Double press</string>
+    <string name="gesture_triple">Triple press</string>
+    <string name="gesture_long">Press and hold</string>
+
+    <string name="action_none">Nothing</string>
+    <string name="action_screenshot">Screenshot</string>
+    <string name="action_record_panel">Screen recording panel</string>
+    <string name="action_record_now">Start recording right away</string>
+    <string name="action_torch">Torch on / off</string>
+    <string name="action_open_app">Open an app</string>
+    <string name="action_open_named">Open %1$s</string>
+    <string name="action_shell">Shell command</string>
+    <string name="action_shell_named">Command: %1$s</string>
+
+    <string name="recording_note">While the screen is being recorded, any press stops the recording.</string>
+    <string name="method_root">Root</string>
+    <string name="method_root_summary">KernelSU, APatch or Magisk</string>
+    <string name="method_shizuku">Shizuku</string>
+    <string name="method_shizuku_summary">Without root, the screen recorder is driven through its Quick Settings tile and takes a few seconds</string>
+    <string name="method_note">If the chosen method is unavailable, the other one is used meanwhile.</string>
+    <string name="screenshot_native">OxygenOS screenshot</string>
+    <string name="screenshot_native_summary">Animation, preview and editing</string>
+    <string name="screenshot_silent">Silent screenshot</string>
+    <string name="screenshot_silent_summary">Saved straight to Pictures/Screenshots</string>
+    <string name="delay">Multi-press delay</string>
+    <string name="delay_value">%1$d ms</string>
+    <string name="delay_summary">Longest pause between two presses. Shorter reacts faster.</string>
+    <string name="haptic">Vibrate on a press</string>
+
+    <string name="setup_shizuku">Allow OpenScreener in Shizuku</string>
+    <string name="setup_shizuku_summary">Tap to grant access</string>
+    <string name="setup_root">Grant root to OpenScreener</string>
+    <string name="setup_root_summary">Open your root manager, allow OpenScreener, then tap here</string>
+    <string name="setup_notifications">Allow notifications</string>
+    <string name="setup_notifications_summary">Shows whether the Snap Key is active</string>
+    <string name="setup_tile">Keep the “Screen recording” tile on the first page of Quick Settings</string>
+    <string name="setup_tile_summary">Needed to record without root</string>
+
+    <string name="last_press">Last press: %1$s at %2$s</string>
+    <string name="last_press_failed">Last press: %1$s at %2$s (the action failed)</string>
+    <string name="footer">In the system settings, keep the Plus Key / Snap Key set to “No action”. The key is ignored while the screen is off.</string>
+
+    <string name="choose_app">Choose an app</string>
+    <string name="shell_hint">For example: cmd statusbar expand-notifications</string>
+    <string name="search">Search</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+</resources>

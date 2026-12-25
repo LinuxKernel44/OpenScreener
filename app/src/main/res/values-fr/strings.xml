@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="channel_name">Écoute de la Snap Key</string>
+
+    <string name="status_off">OpenScreener est désactivé</string>
+    <string name="status_connecting">Connexion…</string>
+    <string name="status_listening">Snap Key active</string>
+    <string name="status_no_backend">Snap Key inactive</string>
+    <string name="status_no_key">Snap Key introuvable</string>
+    <string name="detail_off">Activez pour utiliser la Snap Key</string>
+    <string name="detail_connecting">Recherche du root ou de Shizuku</string>
+    <string name="detail_via">Via %1$s</string>
+    <string name="detail_fallback">Méthode choisie indisponible, passage par %1$s</string>
+    <string name="detail_no_backend">Ni le root ni Shizuku ne répondent</string>
+    <string name="detail_no_key">Aucun périphérique ne signale la Plus Key sur ce téléphone</string>
+    <string name="backend_root">root</string>
+    <string name="backend_shizuku_root">Shizuku (root)</string>
+    <string name="backend_shizuku_adb">Shizuku (adb)</string>
+
+    <string name="section_key">Snap Key</string>
+    <string name="section_method">Méthode</string>
+    <string name="section_screenshot">Capture d\'écran</string>
+    <string name="section_feel">Appuis</string>
+    <string name="section_setup">Pour terminer la configuration</string>
+
+    <string name="gesture_single">Un appui</string>
+    <string name="gesture_double">Deux appuis</string>
+    <string name="gesture_triple">Trois appuis</string>
+    <string name="gesture_long">Appui long</string>
+
+    <string name="action_none">Rien</string>
+    <string name="action_screenshot">Capture d\'écran</string>
+    <string name="action_record_panel">Panneau d\'enregistrement d\'écran</string>
+    <string name="action_record_now">Démarrer l\'enregistrement directement</string>
+    <string name="action_torch">Allumer / éteindre la lampe</string>
+    <string name="action_open_app">Ouvrir une application</string>
+    <string name="action_open_named">Ouvrir %1$s</string>
+    <string name="action_shell">Commande shell</string>
+    <string name="action_shell_named">Commande : %1$s</string>
+
+    <string name="recording_note">Pendant un enregistrement d\'écran, n\'importe quel appui l\'arrête.</string>
+    <string name="method_root">Root</string>
+    <string name="method_root_summary">KernelSU, APatch ou Magisk</string>
+    <string name="method_shizuku">Shizuku</string>
+    <string name="method_shizuku_summary">Sans root, l\'enregistreur est piloté par sa tuile des réglages rapides et met quelques secondes</string>
+    <string name="method_note">Si la méthode choisie est indisponible, l\'autre prend le relais.</string>
+    <string name="screenshot_native">Capture OxygenOS</string>
+    <string name="screenshot_native_summary">Animation, aperçu et retouche</string>
+    <string name="screenshot_silent">Capture silencieuse</string>
+    <string name="screenshot_silent_summary">Enregistrée directement dans Pictures/Screenshots</string>
+    <string name="delay">Délai entre les appuis</string>
+    <string name="delay_value">%1$d ms</string>
+    <string name="delay_summary">Pause maximale entre deux appuis. Plus court, la réaction est plus rapide.</string>
+    <string name="haptic">Vibrer à chaque appui</string>
+
+    <string name="setup_shizuku">Autoriser OpenScreener dans Shizuku</string>
+    <string name="setup_shizuku_summary">Touchez pour accorder l\'accès</string>
+    <string name="setup_root">Accorder le root à OpenScreener</string>
+    <string name="setup_root_summary">Autorisez OpenScreener dans votre gestionnaire root, puis touchez ici</string>
+    <string name="setup_notifications">Autoriser les notifications</string>
+    <string name="setup_notifications_summary">Indique si la Snap Key est active</string>
+    <string name="setup_tile">Gardez la tuile « Enregistrement d\'écran » sur la première page des réglages rapides</string>
+    <string name="setup_tile_summary">Nécessaire pour enregistrer sans root</string>
+
+    <string name="last_press">Dernier geste : %1$s à %2$s</string>
+    <string name="last_press_failed">Dernier geste : %1$s à %2$s (l\'action a échoué)</string>
+    <string name="footer">Dans les réglages système, laissez la Plus Key / Snap Key sur « Aucune action ». La touche est ignorée écran éteint.</string>
+
+    <string name="choose_app">Choisir une application</string>
+    <string name="shell_hint">Par exemple : cmd statusbar expand-notifications</string>
+    <string name="search">Rechercher</string>
+    <string name="save">Enregistrer</string>
+    <string name="cancel">Annuler</string>
+</resources>
